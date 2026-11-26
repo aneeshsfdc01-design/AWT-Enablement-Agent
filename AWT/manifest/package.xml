@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+<!--<types>
+        <members>Ascend_Clinics_Front_Desk_Agent</members>
+        <name>AiAuthoringBundle</name>
+    </types>-->
+    <types>
+        <!--<members>AscendClinicsActionsTest</members>-->
+        <members>AscendGetAppointmentsAction</members>
+        <members>AscendRescheduleAppointmentAction</members>
+        <members>AscendVerifyPatientAction</members>
+        <members>TestDataFactory</members>
+        <name>ApexClass</name>
+    </types>
+    <types>
+        <members>Appointment__c.Appointment_Date_Time__c</members>
+        <members>Appointment__c.Contact__c</members>
+        <members>Appointment__c.Department__c</members>
+        <members>Appointment__c.Doctor__c</members>
+        <members>Appointment__c.Status__c</members>
+        <members>Contact.Patient_ID__c</members>
+        <name>CustomField</name>
+    </types>
+    <types>
+        <members>Appointment__c</members>
+        <name>CustomObject</name>
+    </types>
+    <types>
+        <members>Ascend_Create_Escalation_Case</members>
+        <name>Flow</name>
+    </types>
+    <types>
+        <members>Ascend_Clinics_Agent_Access</members>
+        <name>PermissionSet</name>
+    </types>
+    <version>66.0</version>
+</Package>
